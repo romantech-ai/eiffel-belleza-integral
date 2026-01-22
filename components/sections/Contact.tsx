@@ -64,8 +64,8 @@ export function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900">Direccion</p>
-                  <p className="text-gray-600">Calle Serrano 45, 28001 Madrid</p>
+                  <p className="font-bold text-gray-900">Dirección</p>
+                  <p className="text-gray-600">C/ Gral. Benavent García, 10, 13600 Alcázar de San Juan</p>
                 </div>
               </div>
 
@@ -76,8 +76,8 @@ export function Contact() {
                   </svg>
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900">Telefono</p>
-                  <p className="text-gray-600">911 234 567</p>
+                  <p className="font-bold text-gray-900">Teléfono</p>
+                  <p className="text-gray-600">645 95 90 70</p>
                 </div>
               </div>
 
@@ -89,14 +89,14 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="font-bold text-gray-900">Horario</p>
-                  <p className="text-gray-600">Lun - Sab: 10:00 - 20:00</p>
+                  <p className="text-gray-600">L-V: 9:30-14:00 / 16:00-19:30 | Sáb: 9:30-14:00</p>
                 </div>
               </div>
             </div>
 
             {/* WhatsApp CTA */}
             <motion.a
-              href="https://wa.me/34911234567"
+              href="https://wa.me/34645959070"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.02 }}

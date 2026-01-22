@@ -4,28 +4,20 @@ import { motion, AnimatePresence } from 'framer-motion'
 
 const faqs = [
   {
-    question: '¿Cuántas sesiones necesito para ver resultados?',
-    answer: 'Depende del tratamiento. Para faciales, desde la primera sesión notarás mejora. Para depilación láser, recomendamos 6-8 sesiones espaciadas cada 4-6 semanas.',
+    question: '¿Necesito pedir cita previa?',
+    answer: 'Sí, recomendamos pedir cita previa para poder atenderte mejor. Puedes llamarnos al 645 95 90 70 o escribirnos por WhatsApp.',
   },
   {
-    question: '¿La depilación láser duele?',
-    answer: 'Con nuestro láser de diodo de última generación, la molestia es mínima. La mayoría de clientas lo describen como un ligero pinchazo. Además, el cabezal tiene sistema de enfriamiento.',
+    question: '¿Cuál es vuestro horario?',
+    answer: 'Abrimos de lunes a viernes de 9:30 a 14:00 y de 16:00 a 19:30. Los sábados de 9:30 a 14:00.',
   },
   {
-    question: '¿Puedo maquillarme después de un tratamiento facial?',
-    answer: 'Recomendamos esperar al menos 4-6 horas después de tratamientos como hidrafacial o dermapen. Para limpiezas básicas, puedes maquillarte a las 2 horas.',
+    question: '¿Dónde estáis ubicados?',
+    answer: 'Estamos en la Calle Gral. Benavent García, 10, en Alcázar de San Juan (Ciudad Real).',
   },
   {
-    question: '¿Trabajáis con productos veganos y cruelty-free?',
-    answer: 'Sí, la mayoría de nuestros productos son veganos y ninguno está testado en animales. Pregunta por nuestra línea 100% vegana.',
-  },
-  {
-    question: '¿Ofrecéis bonos o packs de sesiones?',
-    answer: 'Sí, tenemos bonos de 5 y 10 sesiones con descuentos del 10% y 15% respectivamente. También ofrecemos packs combinados de tratamientos.',
-  },
-  {
-    question: '¿Puedo cancelar o cambiar mi cita?',
-    answer: 'Puedes modificar tu cita con al menos 24 horas de antelación sin coste. Cancelaciones con menos tiempo pueden tener un cargo del 50%.',
+    question: '¿Cómo puedo contactar con vosotros?',
+    answer: 'Puedes llamarnos al 645 95 90 70, escribirnos por WhatsApp al mismo número, o enviarnos un email a eiffelbelleza@gmail.com.',
   },
 ]
 

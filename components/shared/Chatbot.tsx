@@ -12,9 +12,9 @@ type Message = {
   content: string;
 };
 
-const WHATSAPP_NUMBER = "34911234567";
-const STORAGE_KEY = "bellissima-chat";
-const ASSISTANT_NAME = "Asistente Bellissima";
+const WHATSAPP_NUMBER = "34645959070";
+const STORAGE_KEY = "eiffel-belleza-chat";
+const ASSISTANT_NAME = "Asistente Eiffel Belleza";
 
 const quickReplies = [
   { label: "Tratamientos", icon: "Sparkles" },
@@ -26,7 +26,7 @@ const quickReplies = [
 const initialMessage: Message = {
   id: "1",
   role: "assistant",
-  content: "Bienvenida a Bellissima. Soy tu asistente personal de belleza. Como puedo ayudarte hoy?",
+  content: "¡Hola! Bienvenida a Eiffel Belleza Integral. Soy tu asistente personal. ¿En qué puedo ayudarte hoy?",
 };
 
 const extractConversationData = (messages: Message[]) => {

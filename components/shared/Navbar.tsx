@@ -2,12 +2,11 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useScrollProgress } from '@/lib/hooks'
+import Image from 'next/image'
 
 const navLinks = [
   { href: '#servicios', label: 'Servicios' },
-  { href: '#nosotros', label: 'Nosotros' },
-  { href: '#equipo', label: 'Equipo' },
-  { href: '#testimonios', label: 'Opiniones' },
+  { href: '#faq', label: 'Preguntas' },
   { href: '#contacto', label: 'Contacto' },
 ]
 
@@ -39,15 +38,14 @@ export function Navbar() {
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-gradient-to-br from-pink-500 to-pink-600 rounded-xl flex items-center justify-center shadow-lg shadow-pink-500/30 group-hover:shadow-pink-500/50 transition-shadow">
-              <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-              </svg>
-            </div>
-            <span className={`text-xl font-bold transition-colors ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
-              Bellissima
-            </span>
+          <a href="#" className="flex items-center">
+            <Image
+              src="/logo.png"
+              alt="Eiffel Belleza Integral"
+              width={140}
+              height={50}
+              className="h-12 w-auto"
+            />
           </a>
 
           {/* Desktop Navigation */}
